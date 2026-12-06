@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-12",
+  "title": "연말과 휴일",
+  "sentences": [
+    {
+      "en": "Do you have any plans for the holidays?",
+      "ko": "연휴에 무슨 계획 있어요?"
+    },
+    {
+      "en": "I can't believe this year is almost over.",
+      "ko": "올해가 벌써 거의 끝났다니 믿기지 않아요."
+    },
+    {
+      "en": "We're having a year-end party next week.",
+      "ko": "다음 주에 송년회가 있어요."
+    },
+    {
+      "en": "I'm going to visit my family.",
+      "ko": "가족을 보러 갈 거예요."
+    },
+    {
+      "en": "What's your New Year's resolution?",
+      "ko": "새해 결심이 뭐예요?"
+    },
+    {
+      "en": "Happy holidays to you and your family.",
+      "ko": "당신과 가족 모두 즐거운 연휴 보내세요."
+    },
+    {
+      "en": "Time really flies.",
+      "ko": "시간 정말 빠르네요."
+    },
+    {
+      "en": "Let's make next year even better.",
+      "ko": "내년은 더 좋은 해로 만들어요."
+    }
+  ],
+  "topic": {
+    "question": "Looking back, what was the best part of this year?",
+    "ko": "올해를 돌아보면 가장 좋았던 일은 무엇인가요?"
+  }
+}

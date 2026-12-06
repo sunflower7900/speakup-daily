@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-11",
+  "title": "감정 표현하기",
+  "sentences": [
+    {
+      "en": "I'm so excited about the trip.",
+      "ko": "여행 때문에 너무 신나요."
+    },
+    {
+      "en": "I was really nervous before the interview.",
+      "ko": "면접 전에 정말 긴장했어요."
+    },
+    {
+      "en": "That made my day.",
+      "ko": "덕분에 오늘 하루가 즐거웠어요."
+    },
+    {
+      "en": "I'm a little disappointed.",
+      "ko": "조금 실망했어요."
+    },
+    {
+      "en": "I can't believe it!",
+      "ko": "믿을 수가 없어요!"
+    },
+    {
+      "en": "I'm proud of you.",
+      "ko": "당신이 자랑스러워요."
+    },
+    {
+      "en": "Don't worry, it's not your fault.",
+      "ko": "걱정 마세요, 당신 잘못이 아니에요."
+    },
+    {
+      "en": "I feel much better now.",
+      "ko": "이제 기분이 훨씬 나아졌어요."
+    }
+  ],
+  "topic": {
+    "question": "Tell me about a moment that made you really happy.",
+    "ko": "정말 행복했던 순간에 대해 이야기해 보세요."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-08",
+  "title": "쇼핑할 때 쓰는 표현",
+  "sentences": [
+    {
+      "en": "Can I try this on?",
+      "ko": "이거 입어 봐도 될까요?"
+    },
+    {
+      "en": "Do you have this in a smaller size?",
+      "ko": "이거 더 작은 사이즈 있나요?"
+    },
+    {
+      "en": "I'm just looking, thanks.",
+      "ko": "그냥 구경하는 중이에요, 감사합니다."
+    },
+    {
+      "en": "Is this on sale?",
+      "ko": "이거 세일 중인가요?"
+    },
+    {
+      "en": "Can I pay by card?",
+      "ko": "카드로 계산할 수 있나요?"
+    },
+    {
+      "en": "I'd like to return this, please.",
+      "ko": "이거 반품하고 싶어요."
+    },
+    {
+      "en": "Could you gift wrap it for me?",
+      "ko": "선물 포장해 주시겠어요?"
+    },
+    {
+      "en": "Where is the fitting room?",
+      "ko": "탈의실이 어디예요?"
+    }
+  ],
+  "topic": {
+    "question": "Describe the last thing you bought and why you bought it.",
+    "ko": "마지막으로 산 물건과 산 이유를 설명해 보세요."
+  }
+}

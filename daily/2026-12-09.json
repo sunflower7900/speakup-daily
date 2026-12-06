@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-09",
+  "title": "건강과 운동",
+  "sentences": [
+    {
+      "en": "I try to work out three times a week.",
+      "ko": "일주일에 세 번 운동하려고 해요."
+    },
+    {
+      "en": "I've been feeling tired lately.",
+      "ko": "요즘 계속 피곤해요."
+    },
+    {
+      "en": "You should drink more water.",
+      "ko": "물을 더 마시는 게 좋아요."
+    },
+    {
+      "en": "I started going to the gym last month.",
+      "ko": "지난달부터 헬스장에 다니기 시작했어요."
+    },
+    {
+      "en": "Walking is good for your health.",
+      "ko": "걷기는 건강에 좋아요."
+    },
+    {
+      "en": "I need to get more sleep.",
+      "ko": "잠을 더 자야 해요."
+    },
+    {
+      "en": "My back hurts after sitting all day.",
+      "ko": "하루 종일 앉아 있었더니 허리가 아파요."
+    },
+    {
+      "en": "Let's go for a walk after dinner.",
+      "ko": "저녁 먹고 산책해요."
+    }
+  ],
+  "topic": {
+    "question": "What do you do to stay healthy?",
+    "ko": "건강을 유지하기 위해 무엇을 하나요?"
+  }
+}

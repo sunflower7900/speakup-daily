@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-07",
+  "title": "겨울 날씨와 계절",
+  "sentences": [
+    {
+      "en": "It's freezing outside today.",
+      "ko": "오늘 밖이 정말 추워요."
+    },
+    {
+      "en": "Make sure you dress warmly.",
+      "ko": "따뜻하게 입고 나가세요."
+    },
+    {
+      "en": "I think it's going to snow tonight.",
+      "ko": "오늘 밤에 눈이 올 것 같아요."
+    },
+    {
+      "en": "I love drinking hot chocolate in winter.",
+      "ko": "겨울에 핫초코 마시는 걸 좋아해요."
+    },
+    {
+      "en": "The roads might be slippery.",
+      "ko": "길이 미끄러울 수도 있어요."
+    },
+    {
+      "en": "I caught a cold last week.",
+      "ko": "지난주에 감기에 걸렸어요."
+    },
+    {
+      "en": "Winter is my favorite season.",
+      "ko": "겨울이 제일 좋아하는 계절이에요."
+    },
+    {
+      "en": "Let's stay inside where it's warm.",
+      "ko": "따뜻한 안에 있어요."
+    }
+  ],
+  "topic": {
+    "question": "What do you like and dislike about winter?",
+    "ko": "겨울의 좋은 점과 싫은 점은 무엇인가요?"
+  }
+}

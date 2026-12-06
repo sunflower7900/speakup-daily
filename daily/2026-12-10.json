@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-10",
+  "title": "전화와 약속 잡기",
+  "sentences": [
+    {
+      "en": "Can I call you back in five minutes?",
+      "ko": "5분 후에 다시 전화드려도 될까요?"
+    },
+    {
+      "en": "Sorry, I missed your call.",
+      "ko": "죄송해요, 전화를 못 받았어요."
+    },
+    {
+      "en": "Are you available tomorrow afternoon?",
+      "ko": "내일 오후에 시간 괜찮으세요?"
+    },
+    {
+      "en": "Can we reschedule our meeting?",
+      "ko": "약속을 다시 잡을 수 있을까요?"
+    },
+    {
+      "en": "What time works best for you?",
+      "ko": "몇 시가 가장 편하세요?"
+    },
+    {
+      "en": "I'll be there in ten minutes.",
+      "ko": "10분 안에 도착할게요."
+    },
+    {
+      "en": "Let's meet in front of the station.",
+      "ko": "역 앞에서 만나요."
+    },
+    {
+      "en": "Something came up, so I can't make it.",
+      "ko": "일이 생겨서 못 갈 것 같아요."
+    }
+  ],
+  "topic": {
+    "question": "Tell me about a time you were late for an appointment.",
+    "ko": "약속에 늦었던 경험을 이야기해 보세요."
+  }
+}

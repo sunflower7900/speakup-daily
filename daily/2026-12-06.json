@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-06",
+  "title": "주말 계획 이야기하기",
+  "sentences": [
+    {
+      "en": "What are you up to this weekend?",
+      "ko": "이번 주말에 뭐 해요?"
+    },
+    {
+      "en": "I'm thinking of going hiking.",
+      "ko": "등산 갈까 생각 중이에요."
+    },
+    {
+      "en": "Do you want to grab brunch on Sunday?",
+      "ko": "일요일에 브런치 먹을래요?"
+    },
+    {
+      "en": "I just want to stay home and relax.",
+      "ko": "그냥 집에서 쉬고 싶어요."
+    },
+    {
+      "en": "Let me know if you're free.",
+      "ko": "시간 되면 알려 주세요."
+    },
+    {
+      "en": "I'm meeting some old friends on Saturday.",
+      "ko": "토요일에 옛 친구들을 만나요."
+    },
+    {
+      "en": "How about we catch a movie?",
+      "ko": "영화 보러 가는 거 어때요?"
+    },
+    {
+      "en": "I'll text you the details later.",
+      "ko": "자세한 건 나중에 문자로 보낼게요."
+    }
+  ],
+  "topic": {
+    "question": "What is your perfect weekend like?",
+    "ko": "당신에게 완벽한 주말은 어떤 모습인가요?"
+  }
+}
