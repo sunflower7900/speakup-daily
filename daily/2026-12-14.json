@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-14",
+  "title": "직장 동료와 대화하기",
+  "sentences": [
+    {
+      "en": "How was your weekend?",
+      "ko": "주말 잘 보냈어요?"
+    },
+    {
+      "en": "Do you have a minute to talk?",
+      "ko": "잠깐 이야기할 시간 있어요?"
+    },
+    {
+      "en": "I'm swamped with work today.",
+      "ko": "오늘 일이 너무 많아요."
+    },
+    {
+      "en": "Could you help me with this report?",
+      "ko": "이 보고서 좀 도와줄 수 있어요?"
+    },
+    {
+      "en": "The meeting got pushed to Thursday.",
+      "ko": "회의가 목요일로 미뤄졌어요."
+    },
+    {
+      "en": "Do you want to grab lunch together?",
+      "ko": "같이 점심 먹을래요?"
+    },
+    {
+      "en": "Thanks for covering for me yesterday.",
+      "ko": "어제 제 일 대신 해 줘서 고마워요."
+    },
+    {
+      "en": "I'm heading out for the day.",
+      "ko": "저 오늘은 이만 퇴근할게요."
+    }
+  ],
+  "topic": {
+    "question": "What do you usually talk about with your coworkers or classmates?",
+    "ko": "동료나 같은 반 친구들과 보통 어떤 이야기를 하나요?"
+  }
+}

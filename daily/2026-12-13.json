@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-13",
+  "title": "식당에서 주문하기",
+  "sentences": [
+    {
+      "en": "Can we get a table for two?",
+      "ko": "두 명 자리 있을까요?"
+    },
+    {
+      "en": "Could I see the menu, please?",
+      "ko": "메뉴판 좀 볼 수 있을까요?"
+    },
+    {
+      "en": "What do you recommend here?",
+      "ko": "여기서 뭐가 맛있어요?"
+    },
+    {
+      "en": "I'll have the chicken salad, please.",
+      "ko": "저는 치킨 샐러드로 할게요."
+    },
+    {
+      "en": "Can I get that without onions?",
+      "ko": "양파는 빼 주실 수 있어요?"
+    },
+    {
+      "en": "Could we get some more water?",
+      "ko": "물 좀 더 주시겠어요?"
+    },
+    {
+      "en": "Everything was really delicious.",
+      "ko": "전부 정말 맛있었어요."
+    },
+    {
+      "en": "Can we get the check, please?",
+      "ko": "계산서 좀 주시겠어요?"
+    }
+  ],
+  "topic": {
+    "question": "What's your favorite restaurant, and what do you usually order there?",
+    "ko": "가장 좋아하는 식당은 어디이고, 거기서 보통 뭘 주문하나요?"
+  }
+}
