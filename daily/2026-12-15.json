@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-15",
+  "title": "공항과 비행기 여행",
+  "sentences": [
+    {
+      "en": "Where can I check in for my flight?",
+      "ko": "제 비행기 체크인은 어디서 하나요?"
+    },
+    {
+      "en": "I'd like a window seat, please.",
+      "ko": "창가 자리로 부탁드려요."
+    },
+    {
+      "en": "How many bags can I check?",
+      "ko": "가방은 몇 개까지 부칠 수 있나요?"
+    },
+    {
+      "en": "My flight has been delayed.",
+      "ko": "제 비행기가 지연됐어요."
+    },
+    {
+      "en": "Which gate does this flight leave from?",
+      "ko": "이 비행기는 몇 번 게이트에서 출발하나요?"
+    },
+    {
+      "en": "I'm here on vacation for a week.",
+      "ko": "일주일 동안 휴가차 왔어요."
+    },
+    {
+      "en": "I can't find my suitcase anywhere.",
+      "ko": "제 여행 가방이 어디에도 안 보여요."
+    },
+    {
+      "en": "How do I get to downtown from here?",
+      "ko": "여기서 시내까지 어떻게 가나요?"
+    }
+  ],
+  "topic": {
+    "question": "What was the most memorable trip you've ever taken?",
+    "ko": "지금까지 가장 기억에 남는 여행은 무엇이었나요?"
+  }
+}

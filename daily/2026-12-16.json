@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-16",
+  "title": "취미 이야기하기",
+  "sentences": [
+    {
+      "en": "What do you like to do in your free time?",
+      "ko": "시간 날 때 뭐 하는 걸 좋아하세요?"
+    },
+    {
+      "en": "I've been learning to play the guitar.",
+      "ko": "요즘 기타 치는 걸 배우고 있어요."
+    },
+    {
+      "en": "I'm really into baking these days.",
+      "ko": "요즘 베이킹에 푹 빠져 있어요."
+    },
+    {
+      "en": "I usually read before going to bed.",
+      "ko": "보통 자기 전에 책을 읽어요."
+    },
+    {
+      "en": "How long have you been doing that?",
+      "ko": "그거 하신 지 얼마나 되셨어요?"
+    },
+    {
+      "en": "I'd love to try painting someday.",
+      "ko": "언젠가 그림 그리기를 해 보고 싶어요."
+    },
+    {
+      "en": "It helps me forget about stress.",
+      "ko": "그걸 하면 스트레스를 잊게 돼요."
+    },
+    {
+      "en": "We should play tennis together sometime.",
+      "ko": "언제 같이 테니스 쳐요."
+    }
+  ],
+  "topic": {
+    "question": "What hobby would you like to start, and why?",
+    "ko": "새로 시작해 보고 싶은 취미가 있나요? 그 이유는 무엇인가요?"
+  }
+}
