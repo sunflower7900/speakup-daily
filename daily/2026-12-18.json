@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-18",
+  "title": "친구를 집에 초대하기",
+  "sentences": [
+    {
+      "en": "Would you like to come over for dinner on Friday?",
+      "ko": "금요일에 저녁 먹으러 우리 집에 올래요?"
+    },
+    {
+      "en": "Come on in and make yourself at home.",
+      "ko": "어서 들어와서 편하게 있어요."
+    },
+    {
+      "en": "Can I take your coat?",
+      "ko": "코트 받아 드릴까요?"
+    },
+    {
+      "en": "Can I get you something to drink?",
+      "ko": "마실 것 좀 드릴까요?"
+    },
+    {
+      "en": "You didn't have to bring anything!",
+      "ko": "아무것도 안 가져와도 됐는데요!"
+    },
+    {
+      "en": "Your place looks really cozy.",
+      "ko": "집이 정말 아늑하네요."
+    },
+    {
+      "en": "Thanks so much for having me.",
+      "ko": "초대해 줘서 정말 고마워요."
+    },
+    {
+      "en": "Text me when you get home safely.",
+      "ko": "집에 잘 도착하면 문자 줘요."
+    }
+  ],
+  "topic": {
+    "question": "How do you usually welcome guests to your home?",
+    "ko": "보통 손님이 집에 오면 어떻게 맞이하나요?"
+  }
+}

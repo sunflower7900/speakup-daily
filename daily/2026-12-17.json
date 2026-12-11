@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-17",
+  "title": "집에서 요리하기",
+  "sentences": [
+    {
+      "en": "What should we make for dinner tonight?",
+      "ko": "오늘 저녁에 뭐 만들어 먹을까요?"
+    },
+    {
+      "en": "I'm going to try a new recipe.",
+      "ko": "새로운 레시피를 한번 해 보려고요."
+    },
+    {
+      "en": "Could you chop the onions for me?",
+      "ko": "양파 좀 썰어 줄 수 있어요?"
+    },
+    {
+      "en": "We're out of eggs, so I'll run to the store.",
+      "ko": "달걀이 다 떨어져서 가게에 금방 다녀올게요."
+    },
+    {
+      "en": "Don't forget to preheat the oven.",
+      "ko": "오븐 예열하는 거 잊지 마세요."
+    },
+    {
+      "en": "It needs a little more salt.",
+      "ko": "소금이 조금 더 필요하겠어요."
+    },
+    {
+      "en": "Dinner's ready, come and eat!",
+      "ko": "저녁 다 됐어요, 와서 드세요!"
+    },
+    {
+      "en": "I'll do the dishes since you cooked.",
+      "ko": "당신이 요리했으니까 설거지는 제가 할게요."
+    }
+  ],
+  "topic": {
+    "question": "What dish can you cook well, and how do you make it?",
+    "ko": "자신 있게 만들 수 있는 요리는 무엇이고, 어떻게 만드나요?"
+  }
+}
