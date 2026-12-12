@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-19",
+  "title": "길 묻기와 대중교통 이용하기",
+  "sentences": [
+    {
+      "en": "Excuse me, how do I get to the museum?",
+      "ko": "실례합니다, 박물관에 어떻게 가요?"
+    },
+    {
+      "en": "Is it within walking distance?",
+      "ko": "걸어서 갈 수 있는 거리예요?"
+    },
+    {
+      "en": "Which bus goes to the city center?",
+      "ko": "어느 버스가 시내로 가요?"
+    },
+    {
+      "en": "Where should I transfer to the green line?",
+      "ko": "초록색 노선으로 어디서 갈아타야 해요?"
+    },
+    {
+      "en": "How many stops is it from here?",
+      "ko": "여기서 몇 정거장 가야 해요?"
+    },
+    {
+      "en": "I think I took the wrong train.",
+      "ko": "기차를 잘못 탄 것 같아요."
+    },
+    {
+      "en": "Could you tell me when we get there?",
+      "ko": "도착하면 알려 주실 수 있어요?"
+    },
+    {
+      "en": "It's right around the corner on your left.",
+      "ko": "모퉁이를 돌면 바로 왼쪽에 있어요."
+    }
+  ],
+  "topic": {
+    "question": "How do you usually get around when you visit a new city?",
+    "ko": "새로운 도시에 가면 보통 어떻게 이동하세요?"
+  }
+}
