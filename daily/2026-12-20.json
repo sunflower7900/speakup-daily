@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-20",
+  "title": "선물 주고받기",
+  "sentences": [
+    {
+      "en": "I got you a little something.",
+      "ko": "작은 선물 하나 준비했어요."
+    },
+    {
+      "en": "You shouldn't have, but thank you so much!",
+      "ko": "안 그러셔도 되는데, 정말 고마워요!"
+    },
+    {
+      "en": "Go ahead and open it.",
+      "ko": "어서 열어 보세요."
+    },
+    {
+      "en": "I hope you like it.",
+      "ko": "마음에 드셨으면 좋겠어요."
+    },
+    {
+      "en": "This is exactly what I wanted!",
+      "ko": "딱 제가 갖고 싶던 거예요!"
+    },
+    {
+      "en": "I had no idea what to get you.",
+      "ko": "뭘 사 드려야 할지 정말 몰랐어요."
+    },
+    {
+      "en": "You can exchange it if it doesn't fit.",
+      "ko": "사이즈가 안 맞으면 교환하셔도 돼요."
+    },
+    {
+      "en": "It's the thought that counts.",
+      "ko": "중요한 건 마음이죠."
+    }
+  ],
+  "topic": {
+    "question": "What is the best gift you've ever received, and why was it special?",
+    "ko": "지금까지 받은 선물 중에 가장 좋았던 건 뭐였고, 왜 특별했나요?"
+  }
+}
