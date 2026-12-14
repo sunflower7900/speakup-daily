@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-21",
+  "title": "집안일과 연말 대청소",
+  "sentences": [
+    {"en": "It's my turn to do the dishes tonight.", "ko": "오늘 밤 설거지는 제 차례예요."},
+    {"en": "Could you take out the trash on your way out?", "ko": "나가는 길에 쓰레기 좀 버려 줄래요?"},
+    {"en": "I usually do laundry on Sunday mornings.", "ko": "저는 보통 일요일 아침에 빨래를 해요."},
+    {"en": "My room is a mess, so I need to clean it.", "ko": "방이 엉망이라서 청소해야 해요."},
+    {"en": "Let's split the chores so it's fair.", "ko": "공평하게 집안일을 나눠서 해요."},
+    {"en": "I hate folding clothes, but I love vacuuming.", "ko": "옷 개는 건 싫지만 청소기 돌리는 건 좋아요."},
+    {"en": "We should do a big cleaning before the new year.", "ko": "새해가 오기 전에 대청소를 해야겠어요."},
+    {"en": "I finally threw out a bunch of old stuff.", "ko": "드디어 오래된 물건들을 잔뜩 버렸어요."}
+  ],
+  "topic": {"question": "Which household chores do you enjoy, and which ones do you try to avoid?", "ko": "어떤 집안일은 즐겁게 하고, 어떤 집안일은 피하고 싶나요?"}
+}
