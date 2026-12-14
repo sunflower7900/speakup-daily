@@ -1,0 +1,676 @@
+{
+ "lessons": [
+  {
+   "date": "2026-12-06",
+   "title": "주말 계획 이야기하기",
+   "sentences": [
+    {
+     "en": "What are you up to this weekend?",
+     "ko": "이번 주말에 뭐 해요?"
+    },
+    {
+     "en": "I'm thinking of going hiking.",
+     "ko": "등산 갈까 생각 중이에요."
+    },
+    {
+     "en": "Do you want to grab brunch on Sunday?",
+     "ko": "일요일에 브런치 먹을래요?"
+    },
+    {
+     "en": "I just want to stay home and relax.",
+     "ko": "그냥 집에서 쉬고 싶어요."
+    },
+    {
+     "en": "Let me know if you're free.",
+     "ko": "시간 되면 알려 주세요."
+    },
+    {
+     "en": "I'm meeting some old friends on Saturday.",
+     "ko": "토요일에 옛 친구들을 만나요."
+    },
+    {
+     "en": "How about we catch a movie?",
+     "ko": "영화 보러 가는 거 어때요?"
+    },
+    {
+     "en": "I'll text you the details later.",
+     "ko": "자세한 건 나중에 문자로 보낼게요."
+    }
+   ],
+   "topic": {
+    "question": "What is your perfect weekend like?",
+    "ko": "당신에게 완벽한 주말은 어떤 모습인가요?"
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "title": "겨울 날씨와 계절",
+   "sentences": [
+    {
+     "en": "It's freezing outside today.",
+     "ko": "오늘 밖이 정말 추워요."
+    },
+    {
+     "en": "Make sure you dress warmly.",
+     "ko": "따뜻하게 입고 나가세요."
+    },
+    {
+     "en": "I think it's going to snow tonight.",
+     "ko": "오늘 밤에 눈이 올 것 같아요."
+    },
+    {
+     "en": "I love drinking hot chocolate in winter.",
+     "ko": "겨울에 핫초코 마시는 걸 좋아해요."
+    },
+    {
+     "en": "The roads might be slippery.",
+     "ko": "길이 미끄러울 수도 있어요."
+    },
+    {
+     "en": "I caught a cold last week.",
+     "ko": "지난주에 감기에 걸렸어요."
+    },
+    {
+     "en": "Winter is my favorite season.",
+     "ko": "겨울이 제일 좋아하는 계절이에요."
+    },
+    {
+     "en": "Let's stay inside where it's warm.",
+     "ko": "따뜻한 안에 있어요."
+    }
+   ],
+   "topic": {
+    "question": "What do you like and dislike about winter?",
+    "ko": "겨울의 좋은 점과 싫은 점은 무엇인가요?"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "title": "쇼핑할 때 쓰는 표현",
+   "sentences": [
+    {
+     "en": "Can I try this on?",
+     "ko": "이거 입어 봐도 될까요?"
+    },
+    {
+     "en": "Do you have this in a smaller size?",
+     "ko": "이거 더 작은 사이즈 있나요?"
+    },
+    {
+     "en": "I'm just looking, thanks.",
+     "ko": "그냥 구경하는 중이에요, 감사합니다."
+    },
+    {
+     "en": "Is this on sale?",
+     "ko": "이거 세일 중인가요?"
+    },
+    {
+     "en": "Can I pay by card?",
+     "ko": "카드로 계산할 수 있나요?"
+    },
+    {
+     "en": "I'd like to return this, please.",
+     "ko": "이거 반품하고 싶어요."
+    },
+    {
+     "en": "Could you gift wrap it for me?",
+     "ko": "선물 포장해 주시겠어요?"
+    },
+    {
+     "en": "Where is the fitting room?",
+     "ko": "탈의실이 어디예요?"
+    }
+   ],
+   "topic": {
+    "question": "Describe the last thing you bought and why you bought it.",
+    "ko": "마지막으로 산 물건과 산 이유를 설명해 보세요."
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "title": "건강과 운동",
+   "sentences": [
+    {
+     "en": "I try to work out three times a week.",
+     "ko": "일주일에 세 번 운동하려고 해요."
+    },
+    {
+     "en": "I've been feeling tired lately.",
+     "ko": "요즘 계속 피곤해요."
+    },
+    {
+     "en": "You should drink more water.",
+     "ko": "물을 더 마시는 게 좋아요."
+    },
+    {
+     "en": "I started going to the gym last month.",
+     "ko": "지난달부터 헬스장에 다니기 시작했어요."
+    },
+    {
+     "en": "Walking is good for your health.",
+     "ko": "걷기는 건강에 좋아요."
+    },
+    {
+     "en": "I need to get more sleep.",
+     "ko": "잠을 더 자야 해요."
+    },
+    {
+     "en": "My back hurts after sitting all day.",
+     "ko": "하루 종일 앉아 있었더니 허리가 아파요."
+    },
+    {
+     "en": "Let's go for a walk after dinner.",
+     "ko": "저녁 먹고 산책해요."
+    }
+   ],
+   "topic": {
+    "question": "What do you do to stay healthy?",
+    "ko": "건강을 유지하기 위해 무엇을 하나요?"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "title": "전화와 약속 잡기",
+   "sentences": [
+    {
+     "en": "Can I call you back in five minutes?",
+     "ko": "5분 후에 다시 전화드려도 될까요?"
+    },
+    {
+     "en": "Sorry, I missed your call.",
+     "ko": "죄송해요, 전화를 못 받았어요."
+    },
+    {
+     "en": "Are you available tomorrow afternoon?",
+     "ko": "내일 오후에 시간 괜찮으세요?"
+    },
+    {
+     "en": "Can we reschedule our meeting?",
+     "ko": "약속을 다시 잡을 수 있을까요?"
+    },
+    {
+     "en": "What time works best for you?",
+     "ko": "몇 시가 가장 편하세요?"
+    },
+    {
+     "en": "I'll be there in ten minutes.",
+     "ko": "10분 안에 도착할게요."
+    },
+    {
+     "en": "Let's meet in front of the station.",
+     "ko": "역 앞에서 만나요."
+    },
+    {
+     "en": "Something came up, so I can't make it.",
+     "ko": "일이 생겨서 못 갈 것 같아요."
+    }
+   ],
+   "topic": {
+    "question": "Tell me about a time you were late for an appointment.",
+    "ko": "약속에 늦었던 경험을 이야기해 보세요."
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "title": "감정 표현하기",
+   "sentences": [
+    {
+     "en": "I'm so excited about the trip.",
+     "ko": "여행 때문에 너무 신나요."
+    },
+    {
+     "en": "I was really nervous before the interview.",
+     "ko": "면접 전에 정말 긴장했어요."
+    },
+    {
+     "en": "That made my day.",
+     "ko": "덕분에 오늘 하루가 즐거웠어요."
+    },
+    {
+     "en": "I'm a little disappointed.",
+     "ko": "조금 실망했어요."
+    },
+    {
+     "en": "I can't believe it!",
+     "ko": "믿을 수가 없어요!"
+    },
+    {
+     "en": "I'm proud of you.",
+     "ko": "당신이 자랑스러워요."
+    },
+    {
+     "en": "Don't worry, it's not your fault.",
+     "ko": "걱정 마세요, 당신 잘못이 아니에요."
+    },
+    {
+     "en": "I feel much better now.",
+     "ko": "이제 기분이 훨씬 나아졌어요."
+    }
+   ],
+   "topic": {
+    "question": "Tell me about a moment that made you really happy.",
+    "ko": "정말 행복했던 순간에 대해 이야기해 보세요."
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "title": "연말과 휴일",
+   "sentences": [
+    {
+     "en": "Do you have any plans for the holidays?",
+     "ko": "연휴에 무슨 계획 있어요?"
+    },
+    {
+     "en": "I can't believe this year is almost over.",
+     "ko": "올해가 벌써 거의 끝났다니 믿기지 않아요."
+    },
+    {
+     "en": "We're having a year-end party next week.",
+     "ko": "다음 주에 송년회가 있어요."
+    },
+    {
+     "en": "I'm going to visit my family.",
+     "ko": "가족을 보러 갈 거예요."
+    },
+    {
+     "en": "What's your New Year's resolution?",
+     "ko": "새해 결심이 뭐예요?"
+    },
+    {
+     "en": "Happy holidays to you and your family.",
+     "ko": "당신과 가족 모두 즐거운 연휴 보내세요."
+    },
+    {
+     "en": "Time really flies.",
+     "ko": "시간 정말 빠르네요."
+    },
+    {
+     "en": "Let's make next year even better.",
+     "ko": "내년은 더 좋은 해로 만들어요."
+    }
+   ],
+   "topic": {
+    "question": "Looking back, what was the best part of this year?",
+    "ko": "올해를 돌아보면 가장 좋았던 일은 무엇인가요?"
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "title": "식당에서 주문하기",
+   "sentences": [
+    {
+     "en": "Can we get a table for two?",
+     "ko": "두 명 자리 있을까요?"
+    },
+    {
+     "en": "Could I see the menu, please?",
+     "ko": "메뉴판 좀 볼 수 있을까요?"
+    },
+    {
+     "en": "What do you recommend here?",
+     "ko": "여기서 뭐가 맛있어요?"
+    },
+    {
+     "en": "I'll have the chicken salad, please.",
+     "ko": "저는 치킨 샐러드로 할게요."
+    },
+    {
+     "en": "Can I get that without onions?",
+     "ko": "양파는 빼 주실 수 있어요?"
+    },
+    {
+     "en": "Could we get some more water?",
+     "ko": "물 좀 더 주시겠어요?"
+    },
+    {
+     "en": "Everything was really delicious.",
+     "ko": "전부 정말 맛있었어요."
+    },
+    {
+     "en": "Can we get the check, please?",
+     "ko": "계산서 좀 주시겠어요?"
+    }
+   ],
+   "topic": {
+    "question": "What's your favorite restaurant, and what do you usually order there?",
+    "ko": "가장 좋아하는 식당은 어디이고, 거기서 보통 뭘 주문하나요?"
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "title": "직장 동료와 대화하기",
+   "sentences": [
+    {
+     "en": "How was your weekend?",
+     "ko": "주말 잘 보냈어요?"
+    },
+    {
+     "en": "Do you have a minute to talk?",
+     "ko": "잠깐 이야기할 시간 있어요?"
+    },
+    {
+     "en": "I'm swamped with work today.",
+     "ko": "오늘 일이 너무 많아요."
+    },
+    {
+     "en": "Could you help me with this report?",
+     "ko": "이 보고서 좀 도와줄 수 있어요?"
+    },
+    {
+     "en": "The meeting got pushed to Thursday.",
+     "ko": "회의가 목요일로 미뤄졌어요."
+    },
+    {
+     "en": "Do you want to grab lunch together?",
+     "ko": "같이 점심 먹을래요?"
+    },
+    {
+     "en": "Thanks for covering for me yesterday.",
+     "ko": "어제 제 일 대신 해 줘서 고마워요."
+    },
+    {
+     "en": "I'm heading out for the day.",
+     "ko": "저 오늘은 이만 퇴근할게요."
+    }
+   ],
+   "topic": {
+    "question": "What do you usually talk about with your coworkers or classmates?",
+    "ko": "동료나 같은 반 친구들과 보통 어떤 이야기를 하나요?"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "title": "공항과 비행기 여행",
+   "sentences": [
+    {
+     "en": "Where can I check in for my flight?",
+     "ko": "제 비행기 체크인은 어디서 하나요?"
+    },
+    {
+     "en": "I'd like a window seat, please.",
+     "ko": "창가 자리로 부탁드려요."
+    },
+    {
+     "en": "How many bags can I check?",
+     "ko": "가방은 몇 개까지 부칠 수 있나요?"
+    },
+    {
+     "en": "My flight has been delayed.",
+     "ko": "제 비행기가 지연됐어요."
+    },
+    {
+     "en": "Which gate does this flight leave from?",
+     "ko": "이 비행기는 몇 번 게이트에서 출발하나요?"
+    },
+    {
+     "en": "I'm here on vacation for a week.",
+     "ko": "일주일 동안 휴가차 왔어요."
+    },
+    {
+     "en": "I can't find my suitcase anywhere.",
+     "ko": "제 여행 가방이 어디에도 안 보여요."
+    },
+    {
+     "en": "How do I get to downtown from here?",
+     "ko": "여기서 시내까지 어떻게 가나요?"
+    }
+   ],
+   "topic": {
+    "question": "What was the most memorable trip you've ever taken?",
+    "ko": "지금까지 가장 기억에 남는 여행은 무엇이었나요?"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "title": "취미 이야기하기",
+   "sentences": [
+    {
+     "en": "What do you like to do in your free time?",
+     "ko": "시간 날 때 뭐 하는 걸 좋아하세요?"
+    },
+    {
+     "en": "I've been learning to play the guitar.",
+     "ko": "요즘 기타 치는 걸 배우고 있어요."
+    },
+    {
+     "en": "I'm really into baking these days.",
+     "ko": "요즘 베이킹에 푹 빠져 있어요."
+    },
+    {
+     "en": "I usually read before going to bed.",
+     "ko": "보통 자기 전에 책을 읽어요."
+    },
+    {
+     "en": "How long have you been doing that?",
+     "ko": "그거 하신 지 얼마나 되셨어요?"
+    },
+    {
+     "en": "I'd love to try painting someday.",
+     "ko": "언젠가 그림 그리기를 해 보고 싶어요."
+    },
+    {
+     "en": "It helps me forget about stress.",
+     "ko": "그걸 하면 스트레스를 잊게 돼요."
+    },
+    {
+     "en": "We should play tennis together sometime.",
+     "ko": "언제 같이 테니스 쳐요."
+    }
+   ],
+   "topic": {
+    "question": "What hobby would you like to start, and why?",
+    "ko": "새로 시작해 보고 싶은 취미가 있나요? 그 이유는 무엇인가요?"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "title": "집에서 요리하기",
+   "sentences": [
+    {
+     "en": "What should we make for dinner tonight?",
+     "ko": "오늘 저녁에 뭐 만들어 먹을까요?"
+    },
+    {
+     "en": "I'm going to try a new recipe.",
+     "ko": "새로운 레시피를 한번 해 보려고요."
+    },
+    {
+     "en": "Could you chop the onions for me?",
+     "ko": "양파 좀 썰어 줄 수 있어요?"
+    },
+    {
+     "en": "We're out of eggs, so I'll run to the store.",
+     "ko": "달걀이 다 떨어져서 가게에 금방 다녀올게요."
+    },
+    {
+     "en": "Don't forget to preheat the oven.",
+     "ko": "오븐 예열하는 거 잊지 마세요."
+    },
+    {
+     "en": "It needs a little more salt.",
+     "ko": "소금이 조금 더 필요하겠어요."
+    },
+    {
+     "en": "Dinner's ready, come and eat!",
+     "ko": "저녁 다 됐어요, 와서 드세요!"
+    },
+    {
+     "en": "I'll do the dishes since you cooked.",
+     "ko": "당신이 요리했으니까 설거지는 제가 할게요."
+    }
+   ],
+   "topic": {
+    "question": "What dish can you cook well, and how do you make it?",
+    "ko": "자신 있게 만들 수 있는 요리는 무엇이고, 어떻게 만드나요?"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "title": "친구를 집에 초대하기",
+   "sentences": [
+    {
+     "en": "Would you like to come over for dinner on Friday?",
+     "ko": "금요일에 저녁 먹으러 우리 집에 올래요?"
+    },
+    {
+     "en": "Come on in and make yourself at home.",
+     "ko": "어서 들어와서 편하게 있어요."
+    },
+    {
+     "en": "Can I take your coat?",
+     "ko": "코트 받아 드릴까요?"
+    },
+    {
+     "en": "Can I get you something to drink?",
+     "ko": "마실 것 좀 드릴까요?"
+    },
+    {
+     "en": "You didn't have to bring anything!",
+     "ko": "아무것도 안 가져와도 됐는데요!"
+    },
+    {
+     "en": "Your place looks really cozy.",
+     "ko": "집이 정말 아늑하네요."
+    },
+    {
+     "en": "Thanks so much for having me.",
+     "ko": "초대해 줘서 정말 고마워요."
+    },
+    {
+     "en": "Text me when you get home safely.",
+     "ko": "집에 잘 도착하면 문자 줘요."
+    }
+   ],
+   "topic": {
+    "question": "How do you usually welcome guests to your home?",
+    "ko": "보통 손님이 집에 오면 어떻게 맞이하나요?"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "title": "길 묻기와 대중교통 이용하기",
+   "sentences": [
+    {
+     "en": "Excuse me, how do I get to the museum?",
+     "ko": "실례합니다, 박물관에 어떻게 가요?"
+    },
+    {
+     "en": "Is it within walking distance?",
+     "ko": "걸어서 갈 수 있는 거리예요?"
+    },
+    {
+     "en": "Which bus goes to the city center?",
+     "ko": "어느 버스가 시내로 가요?"
+    },
+    {
+     "en": "Where should I transfer to the green line?",
+     "ko": "초록색 노선으로 어디서 갈아타야 해요?"
+    },
+    {
+     "en": "How many stops is it from here?",
+     "ko": "여기서 몇 정거장 가야 해요?"
+    },
+    {
+     "en": "I think I took the wrong train.",
+     "ko": "기차를 잘못 탄 것 같아요."
+    },
+    {
+     "en": "Could you tell me when we get there?",
+     "ko": "도착하면 알려 주실 수 있어요?"
+    },
+    {
+     "en": "It's right around the corner on your left.",
+     "ko": "모퉁이를 돌면 바로 왼쪽에 있어요."
+    }
+   ],
+   "topic": {
+    "question": "How do you usually get around when you visit a new city?",
+    "ko": "새로운 도시에 가면 보통 어떻게 이동하세요?"
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "title": "선물 주고받기",
+   "sentences": [
+    {
+     "en": "I got you a little something.",
+     "ko": "작은 선물 하나 준비했어요."
+    },
+    {
+     "en": "You shouldn't have, but thank you so much!",
+     "ko": "안 그러셔도 되는데, 정말 고마워요!"
+    },
+    {
+     "en": "Go ahead and open it.",
+     "ko": "어서 열어 보세요."
+    },
+    {
+     "en": "I hope you like it.",
+     "ko": "마음에 드셨으면 좋겠어요."
+    },
+    {
+     "en": "This is exactly what I wanted!",
+     "ko": "딱 제가 갖고 싶던 거예요!"
+    },
+    {
+     "en": "I had no idea what to get you.",
+     "ko": "뭘 사 드려야 할지 정말 몰랐어요."
+    },
+    {
+     "en": "You can exchange it if it doesn't fit.",
+     "ko": "사이즈가 안 맞으면 교환하셔도 돼요."
+    },
+    {
+     "en": "It's the thought that counts.",
+     "ko": "중요한 건 마음이죠."
+    }
+   ],
+   "topic": {
+    "question": "What is the best gift you've ever received, and why was it special?",
+    "ko": "지금까지 받은 선물 중에 가장 좋았던 건 뭐였고, 왜 특별했나요?"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "title": "집안일과 연말 대청소",
+   "sentences": [
+    {
+     "en": "It's my turn to do the dishes tonight.",
+     "ko": "오늘 밤 설거지는 제 차례예요."
+    },
+    {
+     "en": "Could you take out the trash on your way out?",
+     "ko": "나가는 길에 쓰레기 좀 버려 줄래요?"
+    },
+    {
+     "en": "I usually do laundry on Sunday mornings.",
+     "ko": "저는 보통 일요일 아침에 빨래를 해요."
+    },
+    {
+     "en": "My room is a mess, so I need to clean it.",
+     "ko": "방이 엉망이라서 청소해야 해요."
+    },
+    {
+     "en": "Let's split the chores so it's fair.",
+     "ko": "공평하게 집안일을 나눠서 해요."
+    },
+    {
+     "en": "I hate folding clothes, but I love vacuuming.",
+     "ko": "옷 개는 건 싫지만 청소기 돌리는 건 좋아요."
+    },
+    {
+     "en": "We should do a big cleaning before the new year.",
+     "ko": "새해가 오기 전에 대청소를 해야겠어요."
+    },
+    {
+     "en": "I finally threw out a bunch of old stuff.",
+     "ko": "드디어 오래된 물건들을 잔뜩 버렸어요."
+    }
+   ],
+   "topic": {
+    "question": "Which household chores do you enjoy, and which ones do you try to avoid?",
+    "ko": "어떤 집안일은 즐겁게 하고, 어떤 집안일은 피하고 싶나요?"
+   }
+  }
+ ]
+}
