@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-24",
+  "title": "미용실에서 머리하기",
+  "sentences": [
+    {"en": "I have an appointment for a haircut at two.", "ko": "두 시에 커트 예약했어요."},
+    {"en": "I'd like just a trim, please.", "ko": "살짝 다듬기만 해 주세요."},
+    {"en": "Could you take a little more off the sides?", "ko": "옆머리를 조금만 더 잘라 주시겠어요?"},
+    {"en": "Please don't cut it too short.", "ko": "너무 짧게 자르지는 말아 주세요."},
+    {"en": "I'm thinking about coloring my hair brown.", "ko": "머리를 갈색으로 염색할까 생각 중이에요."},
+    {"en": "How long will it take?", "ko": "얼마나 걸릴까요?"},
+    {"en": "I love how it turned out.", "ko": "머리가 정말 마음에 들게 나왔어요."},
+    {"en": "Did you get a haircut? It looks great!", "ko": "머리 잘랐어요? 정말 잘 어울려요!"}
+  ],
+  "topic": {"question": "Have you ever made a big change to your hairstyle? How did it go?", "ko": "머리 스타일을 크게 바꿔 본 적이 있나요? 결과는 어땠나요?"}
+}

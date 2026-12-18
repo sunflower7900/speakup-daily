@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-23",
+  "title": "영화와 드라마 이야기하기",
+  "sentences": [
+    {"en": "Have you seen any good movies lately?", "ko": "최근에 재미있는 영화 봤어요?"},
+    {"en": "I stayed up late watching a new show.", "ko": "새 드라마를 보느라 늦게까지 안 잤어요."},
+    {"en": "What's the story about?", "ko": "무슨 내용이에요?"},
+    {"en": "Please don't tell me how it ends.", "ko": "결말은 말하지 말아 주세요."},
+    {"en": "The ending really surprised me.", "ko": "결말이 정말 뜻밖이었어요."},
+    {"en": "I like comedies more than scary movies.", "ko": "저는 무서운 영화보다 코미디를 더 좋아해요."},
+    {"en": "The main actor did an amazing job.", "ko": "주연 배우가 연기를 정말 잘했어요."},
+    {"en": "You should definitely watch it.", "ko": "그거 꼭 보세요."}
+  ],
+  "topic": {"question": "What movie or show would you recommend to a friend, and why?", "ko": "친구에게 추천하고 싶은 영화나 드라마는 무엇이고, 그 이유는 무엇인가요?"}
+}

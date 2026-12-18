@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-25",
+  "title": "크리스마스 보내기",
+  "sentences": [
+    {"en": "Merry Christmas! Did you sleep well?", "ko": "메리 크리스마스! 잘 잤어요?"},
+    {"en": "We decorated the Christmas tree together.", "ko": "우리는 크리스마스트리를 함께 꾸몄어요."},
+    {"en": "The lights downtown are so beautiful tonight.", "ko": "오늘 밤 시내 불빛이 정말 예뻐요."},
+    {"en": "I've been listening to Christmas songs all day.", "ko": "하루 종일 캐럴을 듣고 있어요."},
+    {"en": "We ordered a cake from the bakery.", "ko": "빵집에 케이크를 주문했어요."},
+    {"en": "The kids couldn't wait to see Santa.", "ko": "아이들이 산타를 무척 보고 싶어 했어요."},
+    {"en": "I was hoping for a white Christmas.", "ko": "화이트 크리스마스를 기대했어요."},
+    {"en": "Let's take a picture in front of the tree.", "ko": "트리 앞에서 사진 찍어요."}
+  ],
+  "topic": {"question": "How do you like to spend Christmas Day?", "ko": "크리스마스를 어떻게 보내는 걸 좋아하나요?"}
+}

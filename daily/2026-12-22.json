@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-22",
+  "title": "병원에서 증상 말하기",
+  "sentences": [
+    {"en": "I'd like to see a doctor, please.", "ko": "진료를 받고 싶어요."},
+    {"en": "I've had a sore throat since yesterday.", "ko": "어제부터 목이 아파요."},
+    {"en": "I have a fever and a bad cough.", "ko": "열이 나고 기침이 심해요."},
+    {"en": "It hurts when I swallow.", "ko": "삼킬 때 아파요."},
+    {"en": "Are you allergic to any medicine?", "ko": "알레르기가 있는 약이 있으세요?"},
+    {"en": "How often should I take this medicine?", "ko": "이 약은 얼마나 자주 먹어야 해요?"},
+    {"en": "You should get plenty of rest.", "ko": "푹 쉬셔야 해요."},
+    {"en": "I hope you feel better soon.", "ko": "얼른 나으시길 바라요."}
+  ],
+  "topic": {"question": "What do you usually do when you start to feel sick?", "ko": "몸이 아프기 시작하면 보통 어떻게 하나요?"}
+}

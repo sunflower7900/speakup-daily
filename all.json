@@ -671,6 +671,174 @@
     "question": "Which household chores do you enjoy, and which ones do you try to avoid?",
     "ko": "어떤 집안일은 즐겁게 하고, 어떤 집안일은 피하고 싶나요?"
    }
+  },
+  {
+   "date": "2026-12-22",
+   "title": "병원에서 증상 말하기",
+   "sentences": [
+    {
+     "en": "I'd like to see a doctor, please.",
+     "ko": "진료를 받고 싶어요."
+    },
+    {
+     "en": "I've had a sore throat since yesterday.",
+     "ko": "어제부터 목이 아파요."
+    },
+    {
+     "en": "I have a fever and a bad cough.",
+     "ko": "열이 나고 기침이 심해요."
+    },
+    {
+     "en": "It hurts when I swallow.",
+     "ko": "삼킬 때 아파요."
+    },
+    {
+     "en": "Are you allergic to any medicine?",
+     "ko": "알레르기가 있는 약이 있으세요?"
+    },
+    {
+     "en": "How often should I take this medicine?",
+     "ko": "이 약은 얼마나 자주 먹어야 해요?"
+    },
+    {
+     "en": "You should get plenty of rest.",
+     "ko": "푹 쉬셔야 해요."
+    },
+    {
+     "en": "I hope you feel better soon.",
+     "ko": "얼른 나으시길 바라요."
+    }
+   ],
+   "topic": {
+    "question": "What do you usually do when you start to feel sick?",
+    "ko": "몸이 아프기 시작하면 보통 어떻게 하나요?"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "title": "영화와 드라마 이야기하기",
+   "sentences": [
+    {
+     "en": "Have you seen any good movies lately?",
+     "ko": "최근에 재미있는 영화 봤어요?"
+    },
+    {
+     "en": "I stayed up late watching a new show.",
+     "ko": "새 드라마를 보느라 늦게까지 안 잤어요."
+    },
+    {
+     "en": "What's the story about?",
+     "ko": "무슨 내용이에요?"
+    },
+    {
+     "en": "Please don't tell me how it ends.",
+     "ko": "결말은 말하지 말아 주세요."
+    },
+    {
+     "en": "The ending really surprised me.",
+     "ko": "결말이 정말 뜻밖이었어요."
+    },
+    {
+     "en": "I like comedies more than scary movies.",
+     "ko": "저는 무서운 영화보다 코미디를 더 좋아해요."
+    },
+    {
+     "en": "The main actor did an amazing job.",
+     "ko": "주연 배우가 연기를 정말 잘했어요."
+    },
+    {
+     "en": "You should definitely watch it.",
+     "ko": "그거 꼭 보세요."
+    }
+   ],
+   "topic": {
+    "question": "What movie or show would you recommend to a friend, and why?",
+    "ko": "친구에게 추천하고 싶은 영화나 드라마는 무엇이고, 그 이유는 무엇인가요?"
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "title": "미용실에서 머리하기",
+   "sentences": [
+    {
+     "en": "I have an appointment for a haircut at two.",
+     "ko": "두 시에 커트 예약했어요."
+    },
+    {
+     "en": "I'd like just a trim, please.",
+     "ko": "살짝 다듬기만 해 주세요."
+    },
+    {
+     "en": "Could you take a little more off the sides?",
+     "ko": "옆머리를 조금만 더 잘라 주시겠어요?"
+    },
+    {
+     "en": "Please don't cut it too short.",
+     "ko": "너무 짧게 자르지는 말아 주세요."
+    },
+    {
+     "en": "I'm thinking about coloring my hair brown.",
+     "ko": "머리를 갈색으로 염색할까 생각 중이에요."
+    },
+    {
+     "en": "How long will it take?",
+     "ko": "얼마나 걸릴까요?"
+    },
+    {
+     "en": "I love how it turned out.",
+     "ko": "머리가 정말 마음에 들게 나왔어요."
+    },
+    {
+     "en": "Did you get a haircut? It looks great!",
+     "ko": "머리 잘랐어요? 정말 잘 어울려요!"
+    }
+   ],
+   "topic": {
+    "question": "Have you ever made a big change to your hairstyle? How did it go?",
+    "ko": "머리 스타일을 크게 바꿔 본 적이 있나요? 결과는 어땠나요?"
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "title": "크리스마스 보내기",
+   "sentences": [
+    {
+     "en": "Merry Christmas! Did you sleep well?",
+     "ko": "메리 크리스마스! 잘 잤어요?"
+    },
+    {
+     "en": "We decorated the Christmas tree together.",
+     "ko": "우리는 크리스마스트리를 함께 꾸몄어요."
+    },
+    {
+     "en": "The lights downtown are so beautiful tonight.",
+     "ko": "오늘 밤 시내 불빛이 정말 예뻐요."
+    },
+    {
+     "en": "I've been listening to Christmas songs all day.",
+     "ko": "하루 종일 캐럴을 듣고 있어요."
+    },
+    {
+     "en": "We ordered a cake from the bakery.",
+     "ko": "빵집에 케이크를 주문했어요."
+    },
+    {
+     "en": "The kids couldn't wait to see Santa.",
+     "ko": "아이들이 산타를 무척 보고 싶어 했어요."
+    },
+    {
+     "en": "I was hoping for a white Christmas.",
+     "ko": "화이트 크리스마스를 기대했어요."
+    },
+    {
+     "en": "Let's take a picture in front of the tree.",
+     "ko": "트리 앞에서 사진 찍어요."
+    }
+   ],
+   "topic": {
+    "question": "How do you like to spend Christmas Day?",
+    "ko": "크리스마스를 어떻게 보내는 걸 좋아하나요?"
+   }
   }
  ]
 }
