@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-30",
+  "title": "호텔에서 묵기",
+  "sentences": [
+    {
+      "en": "Hi, I have a reservation under Kim.",
+      "ko": "안녕하세요, 김으로 예약했어요."
+    },
+    {
+      "en": "What time is breakfast served?",
+      "ko": "아침 식사는 몇 시에 하나요?"
+    },
+    {
+      "en": "Could we get some extra towels?",
+      "ko": "수건을 좀 더 받을 수 있을까요?"
+    },
+    {
+      "en": "The heater in my room isn't working.",
+      "ko": "제 방 난방이 안 돼요."
+    },
+    {
+      "en": "Is it possible to check out late?",
+      "ko": "늦게 체크아웃할 수 있을까요?"
+    },
+    {
+      "en": "I think I left my key in the room.",
+      "ko": "방에 열쇠를 두고 나온 것 같아요."
+    },
+    {
+      "en": "Do you have a room with a better view?",
+      "ko": "전망이 더 좋은 방이 있나요?"
+    },
+    {
+      "en": "Can I leave my bags here until this afternoon?",
+      "ko": "오늘 오후까지 여기에 짐을 맡겨도 될까요?"
+    }
+  ],
+  "topic": {
+    "question": "What is most important to you when you choose a hotel?",
+    "ko": "호텔을 고를 때 가장 중요하게 생각하는 점은 무엇인가요?"
+  }
+}

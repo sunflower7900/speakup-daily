@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-31",
+  "title": "사진 찍고 추억 나누기",
+  "sentences": [
+    {
+      "en": "Would you mind taking a picture of us?",
+      "ko": "저희 사진 좀 찍어 주시겠어요?"
+    },
+    {
+      "en": "Everybody get closer and smile!",
+      "ko": "다들 가까이 붙어서 웃으세요!"
+    },
+    {
+      "en": "Let's take one more just in case.",
+      "ko": "혹시 모르니까 한 장 더 찍어요."
+    },
+    {
+      "en": "I think I blinked in that one.",
+      "ko": "그 사진에서는 눈을 감은 것 같아요."
+    },
+    {
+      "en": "Can you send me those pictures later?",
+      "ko": "나중에 그 사진들 좀 보내 줄래요?"
+    },
+    {
+      "en": "This picture brings back so many memories.",
+      "ko": "이 사진을 보니 추억이 정말 많이 떠올라요."
+    },
+    {
+      "en": "You haven't changed at all since then.",
+      "ko": "그때랑 하나도 안 변했네요."
+    },
+    {
+      "en": "I want to print my favorite photos this year.",
+      "ko": "올해 가장 마음에 드는 사진들을 인화하고 싶어요."
+    }
+  ],
+  "topic": {
+    "question": "Describe a photo that brings back good memories for you.",
+    "ko": "좋은 추억을 떠올리게 하는 사진 한 장을 설명해 주세요."
+  }
+}

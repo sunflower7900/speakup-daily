@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-29",
+  "title": "스마트폰과 컴퓨터 문제",
+  "sentences": [
+    {
+      "en": "My phone battery is about to die.",
+      "ko": "휴대폰 배터리가 거의 다 됐어요."
+    },
+    {
+      "en": "Can I borrow your charger for a minute?",
+      "ko": "충전기 잠깐 빌릴 수 있을까요?"
+    },
+    {
+      "en": "The internet is really slow today.",
+      "ko": "오늘 인터넷이 정말 느려요."
+    },
+    {
+      "en": "Have you tried turning it off and on again?",
+      "ko": "껐다가 다시 켜 보셨어요?"
+    },
+    {
+      "en": "I forgot my password again.",
+      "ko": "비밀번호를 또 잊어버렸어요."
+    },
+    {
+      "en": "My laptop froze in the middle of my work.",
+      "ko": "작업하는 도중에 노트북이 멈췄어요."
+    },
+    {
+      "en": "I dropped my phone and cracked the screen.",
+      "ko": "휴대폰을 떨어뜨려서 화면에 금이 갔어요."
+    },
+    {
+      "en": "I spend too much time looking at my phone.",
+      "ko": "저는 휴대폰을 보는 데 시간을 너무 많이 써요."
+    }
+  ],
+  "topic": {
+    "question": "How would your life change if you didn't have a smartphone for a week?",
+    "ko": "일주일 동안 스마트폰이 없다면 생활이 어떻게 달라질까요?"
+  }
+}

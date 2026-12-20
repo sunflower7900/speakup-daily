@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-27",
+  "title": "카페에서 시간 보내기",
+  "sentences": [
+    {
+      "en": "Can I get a small latte to go?",
+      "ko": "라떼 작은 사이즈로 포장해 주시겠어요?"
+    },
+    {
+      "en": "Could you make that with oat milk?",
+      "ko": "귀리 우유로 만들어 주실 수 있나요?"
+    },
+    {
+      "en": "I'd like my coffee iced, please.",
+      "ko": "커피는 아이스로 주세요."
+    },
+    {
+      "en": "Is anyone sitting here?",
+      "ko": "여기 자리 있나요?"
+    },
+    {
+      "en": "What's the password for the Wi-Fi?",
+      "ko": "와이파이 비밀번호가 뭐예요?"
+    },
+    {
+      "en": "This place gets really crowded on weekends.",
+      "ko": "여기는 주말에 정말 붐벼요."
+    },
+    {
+      "en": "I can't drink coffee late in the day.",
+      "ko": "저는 늦은 시간에는 커피를 못 마셔요."
+    },
+    {
+      "en": "Let's find a table by the window.",
+      "ko": "창가 쪽 자리를 찾아봐요."
+    }
+  ],
+  "topic": {
+    "question": "What do you like to do when you go to a coffee shop?",
+    "ko": "카페에 가면 주로 무엇을 하면서 시간을 보내나요?"
+  }
+}

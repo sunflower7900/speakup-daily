@@ -1,0 +1,42 @@
+{
+  "date": "2027-01-03",
+  "title": "돈 관리와 절약하기",
+  "sentences": [
+    {
+      "en": "I'm trying to save money these days.",
+      "ko": "요즘 돈을 아끼려고 노력하고 있어요."
+    },
+    {
+      "en": "I spent way too much last month.",
+      "ko": "지난달에 돈을 너무 많이 썼어요."
+    },
+    {
+      "en": "That's a little out of my budget.",
+      "ko": "그건 제 예산을 조금 넘어요."
+    },
+    {
+      "en": "I pack my own lunch to save money.",
+      "ko": "돈을 아끼려고 도시락을 싸서 다녀요."
+    },
+    {
+      "en": "Let's split the bill this time.",
+      "ko": "이번에는 나눠서 계산해요."
+    },
+    {
+      "en": "I'll pay you back tomorrow, I promise.",
+      "ko": "내일 꼭 갚을게요, 약속해요."
+    },
+    {
+      "en": "I'm saving up for a new car.",
+      "ko": "새 차를 사려고 돈을 모으고 있어요."
+    },
+    {
+      "en": "Do you really need it, or do you just want it?",
+      "ko": "정말 필요한 거예요, 아니면 그냥 갖고 싶은 거예요?"
+    }
+  ],
+  "topic": {
+    "question": "What are some good ways to save money in everyday life?",
+    "ko": "일상생활에서 돈을 아끼는 좋은 방법에는 어떤 것들이 있나요?"
+  }
+}

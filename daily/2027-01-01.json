@@ -1,0 +1,42 @@
+{
+  "date": "2027-01-01",
+  "title": "새해 첫날 보내기",
+  "sentences": [
+    {
+      "en": "Happy New Year! I wish you all the best.",
+      "ko": "새해 복 많이 받으세요! 좋은 일만 가득하길 바라요."
+    },
+    {
+      "en": "Did you stay up until midnight?",
+      "ko": "자정까지 깨어 있었어요?"
+    },
+    {
+      "en": "We got up early to watch the sunrise.",
+      "ko": "해돋이를 보려고 일찍 일어났어요."
+    },
+    {
+      "en": "We always eat rice cake soup on New Year's Day.",
+      "ko": "우리는 새해 첫날에 항상 떡국을 먹어요."
+    },
+    {
+      "en": "I called my grandparents this morning.",
+      "ko": "오늘 아침에 할머니, 할아버지께 전화드렸어요."
+    },
+    {
+      "en": "I want to start keeping a diary.",
+      "ko": "일기를 쓰기 시작하고 싶어요."
+    },
+    {
+      "en": "This year, I'm going to speak English every day.",
+      "ko": "올해는 매일 영어로 말할 거예요."
+    },
+    {
+      "en": "I have a good feeling about this year.",
+      "ko": "올해는 왠지 느낌이 좋아요."
+    }
+  ],
+  "topic": {
+    "question": "What would you like to do differently this year?",
+    "ko": "올해는 어떤 점을 다르게 해 보고 싶나요?"
+  }
+}

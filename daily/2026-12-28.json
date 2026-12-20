@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-28",
+  "title": "우체국에서 택배 보내기",
+  "sentences": [
+    {
+      "en": "I'd like to send this package to Canada.",
+      "ko": "이 소포를 캐나다로 보내고 싶어요."
+    },
+    {
+      "en": "How long will it take to arrive?",
+      "ko": "도착하는 데 얼마나 걸릴까요?"
+    },
+    {
+      "en": "What's the cheapest way to ship this?",
+      "ko": "가장 저렴하게 보내는 방법이 뭐예요?"
+    },
+    {
+      "en": "Please be careful, there's glass inside.",
+      "ko": "안에 유리가 들어 있으니 조심해 주세요."
+    },
+    {
+      "en": "Do I need to fill out a form?",
+      "ko": "양식을 작성해야 하나요?"
+    },
+    {
+      "en": "Can I get a tracking number for this?",
+      "ko": "배송 조회 번호를 받을 수 있을까요?"
+    },
+    {
+      "en": "My package still hasn't shown up.",
+      "ko": "제 택배가 아직도 안 왔어요."
+    },
+    {
+      "en": "The delivery driver left it at the front door.",
+      "ko": "배달 기사님이 현관 앞에 두고 가셨어요."
+    }
+  ],
+  "topic": {
+    "question": "Tell me about a time you sent or received a special package.",
+    "ko": "특별한 택배를 보내거나 받았던 경험을 이야기해 주세요."
+  }
+}

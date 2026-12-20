@@ -1,0 +1,42 @@
+{
+  "date": "2027-01-02",
+  "title": "스키장에서 놀기",
+  "sentences": [
+    {
+      "en": "Have you ever been skiing before?",
+      "ko": "스키 타 본 적 있어요?"
+    },
+    {
+      "en": "I'd like to rent skis and boots.",
+      "ko": "스키와 부츠를 빌리고 싶어요."
+    },
+    {
+      "en": "This is my first time on a snowboard.",
+      "ko": "스노보드는 이번이 처음이에요."
+    },
+    {
+      "en": "Let's start on the beginner slope.",
+      "ko": "초보자 코스부터 시작해요."
+    },
+    {
+      "en": "I keep falling, but it's so much fun.",
+      "ko": "자꾸 넘어지지만 정말 재미있어요."
+    },
+    {
+      "en": "Could you show me how to stop?",
+      "ko": "어떻게 멈추는지 알려 주실래요?"
+    },
+    {
+      "en": "My hands are numb even with gloves on.",
+      "ko": "장갑을 꼈는데도 손에 감각이 없어요."
+    },
+    {
+      "en": "Let's take a break and warm up inside.",
+      "ko": "잠깐 쉬면서 안에서 몸 좀 녹여요."
+    }
+  ],
+  "topic": {
+    "question": "Do you enjoy winter sports? Tell me why or why not.",
+    "ko": "겨울 스포츠를 좋아하나요? 좋아하거나 좋아하지 않는 이유를 말해 주세요."
+  }
+}

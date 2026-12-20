@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-26",
+  "title": "반려동물 이야기하기",
+  "sentences": [
+    {
+      "en": "Do you have any pets at home?",
+      "ko": "집에 반려동물을 키우세요?"
+    },
+    {
+      "en": "I have to walk my dog twice a day.",
+      "ko": "하루에 두 번 강아지를 산책시켜야 해요."
+    },
+    {
+      "en": "My cat sleeps on my bed every night.",
+      "ko": "우리 고양이는 매일 밤 제 침대에서 자요."
+    },
+    {
+      "en": "Is it okay if I pet your dog?",
+      "ko": "강아지를 쓰다듬어도 될까요?"
+    },
+    {
+      "en": "He's friendly, but he barks at strangers.",
+      "ko": "순하긴 한데 낯선 사람을 보면 짖어요."
+    },
+    {
+      "en": "We adopted her from a shelter last year.",
+      "ko": "작년에 보호소에서 입양했어요."
+    },
+    {
+      "en": "I need to take my puppy to the vet.",
+      "ko": "강아지를 동물병원에 데려가야 해요."
+    },
+    {
+      "en": "Who's going to feed the cat while you're away?",
+      "ko": "집을 비우는 동안 고양이 밥은 누가 줘요?"
+    }
+  ],
+  "topic": {
+    "question": "If you could have any pet, what would you choose, and why?",
+    "ko": "어떤 반려동물이든 키울 수 있다면 무엇을 고르고 싶고, 그 이유는 뭔가요?"
+  }
+}

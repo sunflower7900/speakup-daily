@@ -839,6 +839,384 @@
     "question": "How do you like to spend Christmas Day?",
     "ko": "크리스마스를 어떻게 보내는 걸 좋아하나요?"
    }
+  },
+  {
+   "date": "2026-12-26",
+   "title": "반려동물 이야기하기",
+   "sentences": [
+    {
+     "en": "Do you have any pets at home?",
+     "ko": "집에 반려동물을 키우세요?"
+    },
+    {
+     "en": "I have to walk my dog twice a day.",
+     "ko": "하루에 두 번 강아지를 산책시켜야 해요."
+    },
+    {
+     "en": "My cat sleeps on my bed every night.",
+     "ko": "우리 고양이는 매일 밤 제 침대에서 자요."
+    },
+    {
+     "en": "Is it okay if I pet your dog?",
+     "ko": "강아지를 쓰다듬어도 될까요?"
+    },
+    {
+     "en": "He's friendly, but he barks at strangers.",
+     "ko": "순하긴 한데 낯선 사람을 보면 짖어요."
+    },
+    {
+     "en": "We adopted her from a shelter last year.",
+     "ko": "작년에 보호소에서 입양했어요."
+    },
+    {
+     "en": "I need to take my puppy to the vet.",
+     "ko": "강아지를 동물병원에 데려가야 해요."
+    },
+    {
+     "en": "Who's going to feed the cat while you're away?",
+     "ko": "집을 비우는 동안 고양이 밥은 누가 줘요?"
+    }
+   ],
+   "topic": {
+    "question": "If you could have any pet, what would you choose, and why?",
+    "ko": "어떤 반려동물이든 키울 수 있다면 무엇을 고르고 싶고, 그 이유는 뭔가요?"
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "title": "카페에서 시간 보내기",
+   "sentences": [
+    {
+     "en": "Can I get a small latte to go?",
+     "ko": "라떼 작은 사이즈로 포장해 주시겠어요?"
+    },
+    {
+     "en": "Could you make that with oat milk?",
+     "ko": "귀리 우유로 만들어 주실 수 있나요?"
+    },
+    {
+     "en": "I'd like my coffee iced, please.",
+     "ko": "커피는 아이스로 주세요."
+    },
+    {
+     "en": "Is anyone sitting here?",
+     "ko": "여기 자리 있나요?"
+    },
+    {
+     "en": "What's the password for the Wi-Fi?",
+     "ko": "와이파이 비밀번호가 뭐예요?"
+    },
+    {
+     "en": "This place gets really crowded on weekends.",
+     "ko": "여기는 주말에 정말 붐벼요."
+    },
+    {
+     "en": "I can't drink coffee late in the day.",
+     "ko": "저는 늦은 시간에는 커피를 못 마셔요."
+    },
+    {
+     "en": "Let's find a table by the window.",
+     "ko": "창가 쪽 자리를 찾아봐요."
+    }
+   ],
+   "topic": {
+    "question": "What do you like to do when you go to a coffee shop?",
+    "ko": "카페에 가면 주로 무엇을 하면서 시간을 보내나요?"
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "title": "우체국에서 택배 보내기",
+   "sentences": [
+    {
+     "en": "I'd like to send this package to Canada.",
+     "ko": "이 소포를 캐나다로 보내고 싶어요."
+    },
+    {
+     "en": "How long will it take to arrive?",
+     "ko": "도착하는 데 얼마나 걸릴까요?"
+    },
+    {
+     "en": "What's the cheapest way to ship this?",
+     "ko": "가장 저렴하게 보내는 방법이 뭐예요?"
+    },
+    {
+     "en": "Please be careful, there's glass inside.",
+     "ko": "안에 유리가 들어 있으니 조심해 주세요."
+    },
+    {
+     "en": "Do I need to fill out a form?",
+     "ko": "양식을 작성해야 하나요?"
+    },
+    {
+     "en": "Can I get a tracking number for this?",
+     "ko": "배송 조회 번호를 받을 수 있을까요?"
+    },
+    {
+     "en": "My package still hasn't shown up.",
+     "ko": "제 택배가 아직도 안 왔어요."
+    },
+    {
+     "en": "The delivery driver left it at the front door.",
+     "ko": "배달 기사님이 현관 앞에 두고 가셨어요."
+    }
+   ],
+   "topic": {
+    "question": "Tell me about a time you sent or received a special package.",
+    "ko": "특별한 택배를 보내거나 받았던 경험을 이야기해 주세요."
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "title": "스마트폰과 컴퓨터 문제",
+   "sentences": [
+    {
+     "en": "My phone battery is about to die.",
+     "ko": "휴대폰 배터리가 거의 다 됐어요."
+    },
+    {
+     "en": "Can I borrow your charger for a minute?",
+     "ko": "충전기 잠깐 빌릴 수 있을까요?"
+    },
+    {
+     "en": "The internet is really slow today.",
+     "ko": "오늘 인터넷이 정말 느려요."
+    },
+    {
+     "en": "Have you tried turning it off and on again?",
+     "ko": "껐다가 다시 켜 보셨어요?"
+    },
+    {
+     "en": "I forgot my password again.",
+     "ko": "비밀번호를 또 잊어버렸어요."
+    },
+    {
+     "en": "My laptop froze in the middle of my work.",
+     "ko": "작업하는 도중에 노트북이 멈췄어요."
+    },
+    {
+     "en": "I dropped my phone and cracked the screen.",
+     "ko": "휴대폰을 떨어뜨려서 화면에 금이 갔어요."
+    },
+    {
+     "en": "I spend too much time looking at my phone.",
+     "ko": "저는 휴대폰을 보는 데 시간을 너무 많이 써요."
+    }
+   ],
+   "topic": {
+    "question": "How would your life change if you didn't have a smartphone for a week?",
+    "ko": "일주일 동안 스마트폰이 없다면 생활이 어떻게 달라질까요?"
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "title": "호텔에서 묵기",
+   "sentences": [
+    {
+     "en": "Hi, I have a reservation under Kim.",
+     "ko": "안녕하세요, 김으로 예약했어요."
+    },
+    {
+     "en": "What time is breakfast served?",
+     "ko": "아침 식사는 몇 시에 하나요?"
+    },
+    {
+     "en": "Could we get some extra towels?",
+     "ko": "수건을 좀 더 받을 수 있을까요?"
+    },
+    {
+     "en": "The heater in my room isn't working.",
+     "ko": "제 방 난방이 안 돼요."
+    },
+    {
+     "en": "Is it possible to check out late?",
+     "ko": "늦게 체크아웃할 수 있을까요?"
+    },
+    {
+     "en": "I think I left my key in the room.",
+     "ko": "방에 열쇠를 두고 나온 것 같아요."
+    },
+    {
+     "en": "Do you have a room with a better view?",
+     "ko": "전망이 더 좋은 방이 있나요?"
+    },
+    {
+     "en": "Can I leave my bags here until this afternoon?",
+     "ko": "오늘 오후까지 여기에 짐을 맡겨도 될까요?"
+    }
+   ],
+   "topic": {
+    "question": "What is most important to you when you choose a hotel?",
+    "ko": "호텔을 고를 때 가장 중요하게 생각하는 점은 무엇인가요?"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "title": "사진 찍고 추억 나누기",
+   "sentences": [
+    {
+     "en": "Would you mind taking a picture of us?",
+     "ko": "저희 사진 좀 찍어 주시겠어요?"
+    },
+    {
+     "en": "Everybody get closer and smile!",
+     "ko": "다들 가까이 붙어서 웃으세요!"
+    },
+    {
+     "en": "Let's take one more just in case.",
+     "ko": "혹시 모르니까 한 장 더 찍어요."
+    },
+    {
+     "en": "I think I blinked in that one.",
+     "ko": "그 사진에서는 눈을 감은 것 같아요."
+    },
+    {
+     "en": "Can you send me those pictures later?",
+     "ko": "나중에 그 사진들 좀 보내 줄래요?"
+    },
+    {
+     "en": "This picture brings back so many memories.",
+     "ko": "이 사진을 보니 추억이 정말 많이 떠올라요."
+    },
+    {
+     "en": "You haven't changed at all since then.",
+     "ko": "그때랑 하나도 안 변했네요."
+    },
+    {
+     "en": "I want to print my favorite photos this year.",
+     "ko": "올해 가장 마음에 드는 사진들을 인화하고 싶어요."
+    }
+   ],
+   "topic": {
+    "question": "Describe a photo that brings back good memories for you.",
+    "ko": "좋은 추억을 떠올리게 하는 사진 한 장을 설명해 주세요."
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "title": "새해 첫날 보내기",
+   "sentences": [
+    {
+     "en": "Happy New Year! I wish you all the best.",
+     "ko": "새해 복 많이 받으세요! 좋은 일만 가득하길 바라요."
+    },
+    {
+     "en": "Did you stay up until midnight?",
+     "ko": "자정까지 깨어 있었어요?"
+    },
+    {
+     "en": "We got up early to watch the sunrise.",
+     "ko": "해돋이를 보려고 일찍 일어났어요."
+    },
+    {
+     "en": "We always eat rice cake soup on New Year's Day.",
+     "ko": "우리는 새해 첫날에 항상 떡국을 먹어요."
+    },
+    {
+     "en": "I called my grandparents this morning.",
+     "ko": "오늘 아침에 할머니, 할아버지께 전화드렸어요."
+    },
+    {
+     "en": "I want to start keeping a diary.",
+     "ko": "일기를 쓰기 시작하고 싶어요."
+    },
+    {
+     "en": "This year, I'm going to speak English every day.",
+     "ko": "올해는 매일 영어로 말할 거예요."
+    },
+    {
+     "en": "I have a good feeling about this year.",
+     "ko": "올해는 왠지 느낌이 좋아요."
+    }
+   ],
+   "topic": {
+    "question": "What would you like to do differently this year?",
+    "ko": "올해는 어떤 점을 다르게 해 보고 싶나요?"
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "title": "스키장에서 놀기",
+   "sentences": [
+    {
+     "en": "Have you ever been skiing before?",
+     "ko": "스키 타 본 적 있어요?"
+    },
+    {
+     "en": "I'd like to rent skis and boots.",
+     "ko": "스키와 부츠를 빌리고 싶어요."
+    },
+    {
+     "en": "This is my first time on a snowboard.",
+     "ko": "스노보드는 이번이 처음이에요."
+    },
+    {
+     "en": "Let's start on the beginner slope.",
+     "ko": "초보자 코스부터 시작해요."
+    },
+    {
+     "en": "I keep falling, but it's so much fun.",
+     "ko": "자꾸 넘어지지만 정말 재미있어요."
+    },
+    {
+     "en": "Could you show me how to stop?",
+     "ko": "어떻게 멈추는지 알려 주실래요?"
+    },
+    {
+     "en": "My hands are numb even with gloves on.",
+     "ko": "장갑을 꼈는데도 손에 감각이 없어요."
+    },
+    {
+     "en": "Let's take a break and warm up inside.",
+     "ko": "잠깐 쉬면서 안에서 몸 좀 녹여요."
+    }
+   ],
+   "topic": {
+    "question": "Do you enjoy winter sports? Tell me why or why not.",
+    "ko": "겨울 스포츠를 좋아하나요? 좋아하거나 좋아하지 않는 이유를 말해 주세요."
+   }
+  },
+  {
+   "date": "2027-01-03",
+   "title": "돈 관리와 절약하기",
+   "sentences": [
+    {
+     "en": "I'm trying to save money these days.",
+     "ko": "요즘 돈을 아끼려고 노력하고 있어요."
+    },
+    {
+     "en": "I spent way too much last month.",
+     "ko": "지난달에 돈을 너무 많이 썼어요."
+    },
+    {
+     "en": "That's a little out of my budget.",
+     "ko": "그건 제 예산을 조금 넘어요."
+    },
+    {
+     "en": "I pack my own lunch to save money.",
+     "ko": "돈을 아끼려고 도시락을 싸서 다녀요."
+    },
+    {
+     "en": "Let's split the bill this time.",
+     "ko": "이번에는 나눠서 계산해요."
+    },
+    {
+     "en": "I'll pay you back tomorrow, I promise.",
+     "ko": "내일 꼭 갚을게요, 약속해요."
+    },
+    {
+     "en": "I'm saving up for a new car.",
+     "ko": "새 차를 사려고 돈을 모으고 있어요."
+    },
+    {
+     "en": "Do you really need it, or do you just want it?",
+     "ko": "정말 필요한 거예요, 아니면 그냥 갖고 싶은 거예요?"
+    }
+   ],
+   "topic": {
+    "question": "What are some good ways to save money in everyday life?",
+    "ko": "일상생활에서 돈을 아끼는 좋은 방법에는 어떤 것들이 있나요?"
+   }
   }
  ]
 }
