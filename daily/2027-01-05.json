@@ -1,0 +1,97 @@
+{
+  "date": "2027-01-05",
+  "title": "이사하고 새 집에 적응하기",
+  "sentences": [
+    {
+      "en": "We're moving to a new apartment next month.",
+      "ko": "저희 다음 달에 새 아파트로 이사 가요."
+    },
+    {
+      "en": "Could you help me pack these boxes?",
+      "ko": "이 상자들 싸는 것 좀 도와줄래요?"
+    },
+    {
+      "en": "Be careful, that box is really heavy.",
+      "ko": "조심하세요, 그 상자 정말 무거워요."
+    },
+    {
+      "en": "Where do you want me to put this?",
+      "ko": "이거 어디에 놓을까요?"
+    },
+    {
+      "en": "I still haven't unpacked everything.",
+      "ko": "아직 짐을 다 못 풀었어요."
+    },
+    {
+      "en": "The new place is much closer to work.",
+      "ko": "새 집은 회사랑 훨씬 더 가까워요."
+    },
+    {
+      "en": "I need to change my address.",
+      "ko": "주소를 변경해야 해요."
+    },
+    {
+      "en": "Let's meet our new neighbors this weekend.",
+      "ko": "이번 주말에 새 이웃들한테 인사하러 가요."
+    }
+  ],
+  "topic": {
+    "question": "What do you think makes a home comfortable to live in?",
+    "ko": "살기 편한 집을 만드는 건 뭐라고 생각해요?"
+  },
+  "words": {
+    "we're": "we are의 줄임말: 우리는 ~이에요",
+    "moving": "(move to) ~로 이사하는",
+    "to": "~로, ~에게; ~하기 위해",
+    "a": "(관사) 하나의, 어떤",
+    "new": "새로운",
+    "apartment": "아파트",
+    "next": "다음의",
+    "month": "달, 월",
+    "could": "(조) ~해 주시겠어요?, ~할 수 있었다",
+    "you": "너, 당신",
+    "help": "(동) 돕다",
+    "me": "나를, 나에게",
+    "pack": "(동) (짐을) 싸다",
+    "these": "이, 이것들",
+    "boxes": "상자들",
+    "be": "(동) ~이다, ~하게 되다",
+    "careful": "조심하는",
+    "that": "그, 저, 그것",
+    "box": "상자",
+    "is": "(be동사) ~이다, ~에 있다",
+    "really": "정말, 진짜",
+    "heavy": "무거운",
+    "where": "어디, 어디에",
+    "do": "(조) 의문·부정문을 만듦; (동) 하다",
+    "want": "(동) 원하다",
+    "put": "(동) 놓다, 두다",
+    "this": "이, 이것",
+    "i": "나, 저",
+    "still": "아직",
+    "haven't": "have not의 줄임말: ~하지 않았다",
+    "unpacked": "unpack의 과거분사: 짐을 푼",
+    "everything": "모든 것",
+    "the": "(관사) 그",
+    "place": "(명) 집, 사는 곳",
+    "much": "많이, 훨씬",
+    "closer": "(close to) 더 가까운",
+    "work": "직장, 회사",
+    "need": "(동) 필요하다, ~해야 한다",
+    "change": "(동) 바꾸다, 변경하다",
+    "my": "나의, 내",
+    "address": "주소",
+    "let's": "let us의 줄임말: ~하자, ~해요",
+    "meet": "(동) 만나다, 인사하다",
+    "our": "우리의",
+    "neighbors": "이웃들",
+    "weekend": "주말",
+    "what": "무엇, 어떤",
+    "think": "(동) 생각하다",
+    "makes": "(동) ~하게 만들다",
+    "home": "집; 집에",
+    "comfortable": "편안한",
+    "live": "(동) 살다",
+    "in": "~안에, ~에"
+  }
+}

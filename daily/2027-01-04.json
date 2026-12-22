@@ -1,0 +1,96 @@
+{
+  "date": "2027-01-04",
+  "title": "도서관 이용하기",
+  "sentences": [
+    {
+      "en": "Where can I find books about cooking?",
+      "ko": "요리에 관한 책은 어디에서 찾을 수 있어요?"
+    },
+    {
+      "en": "I'd like to get a library card.",
+      "ko": "도서관 카드를 만들고 싶어요."
+    },
+    {
+      "en": "How many books can I borrow at once?",
+      "ko": "한 번에 책을 몇 권까지 빌릴 수 있어요?"
+    },
+    {
+      "en": "When do I have to return these?",
+      "ko": "이것들은 언제까지 반납해야 해요?"
+    },
+    {
+      "en": "Can I renew this book online?",
+      "ko": "이 책을 온라인으로 연장할 수 있어요?"
+    },
+    {
+      "en": "Sorry, I think this book is overdue.",
+      "ko": "죄송해요, 이 책 반납 기한이 지난 것 같아요."
+    },
+    {
+      "en": "Please keep your voice down in here.",
+      "ko": "여기서는 목소리를 좀 낮춰 주세요."
+    },
+    {
+      "en": "Is there a quiet place to study?",
+      "ko": "공부할 만한 조용한 곳이 있나요?"
+    }
+  ],
+  "topic": {
+    "question": "What kind of books do you enjoy reading, and where do you read them?",
+    "ko": "어떤 종류의 책을 즐겨 읽고, 어디에서 읽나요?"
+  },
+  "words": {
+    "where": "어디, 어디에",
+    "can": "(조) ~할 수 있다, ~해도 되다",
+    "i": "나, 저",
+    "find": "(동) 찾다",
+    "books": "책들",
+    "about": "~에 대해",
+    "cooking": "요리",
+    "i'd": "I would의 줄임말: 나는 ~하고 싶어요",
+    "like": "(동) 좋아하다; (would like) ~하고 싶다",
+    "to": "~로, ~에게; ~하기 위해",
+    "get": "(동) 얻다, 받다, 사다",
+    "a": "(관사) 하나의, 어떤",
+    "library": "도서관",
+    "card": "카드",
+    "how": "어떻게, 얼마나",
+    "many": "많은",
+    "borrow": "(동) 빌리다",
+    "at": "~에, ~에서",
+    "once": "(at once) 한 번에",
+    "when": "언제; ~할 때",
+    "do": "(조) 의문·부정문을 만듦; (동) 하다",
+    "have": "(동) 가지고 있다, 먹다; (조) 완료형",
+    "return": "(동) 반납하다",
+    "these": "이, 이것들",
+    "renew": "(동) (대출을) 연장하다",
+    "this": "이, 이것",
+    "book": "책",
+    "online": "온라인으로",
+    "sorry": "미안해요",
+    "think": "(동) 생각하다",
+    "is": "(be동사) ~이다, ~에 있다",
+    "overdue": "(반납) 기한이 지난",
+    "please": "~해 주세요, 부탁해요",
+    "keep": "(keep down) 낮추다",
+    "your": "너의, 당신의",
+    "voice": "목소리",
+    "down": "(keep down) 낮추다",
+    "in": "~안에, ~에",
+    "here": "여기",
+    "there": "거기, 그곳 (there is: ~이 있다)",
+    "quiet": "조용한",
+    "place": "장소, 곳",
+    "study": "(동) 공부하다",
+    "what": "무엇, 어떤",
+    "kind": "종류",
+    "of": "~의",
+    "you": "너, 당신",
+    "enjoy": "(동) 즐기다",
+    "reading": "읽기",
+    "and": "그리고, ~와",
+    "read": "(동) 읽다",
+    "them": "그것들을"
+  }
+}
